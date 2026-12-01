@@ -3,7 +3,7 @@
 Aplicação web CRUD para gestão de estoque de um supermercado.
 O back-end é **Node.js + Express** com banco **PostgreSQL**. O front-end é HTML/CSS/JS puro, servido pela própria aplicação. A aplicação está preparada para ser hospedada no **Google Cloud Run** com o banco no **Cloud SQL**.
 
-Projeto reaproveitado da disciplina de Computação em Nuvem para o trabalho de Sistemas Operacionais. O relatório técnico está em [`docs/relatorio/relatorio.pdf`](docs/relatorio/relatorio.pdf) (fonte LaTeX em [`docs/relatorio/relatorio.tex`](docs/relatorio/relatorio.tex)).
+Projeto reaproveitado da disciplina de Computação em Nuvem para o trabalho de Sistemas Operacionais. O relatório técnico está em [`docs/relatorio/relatorio.pdf`](docs/relatorio/relatorio.pdf) (fonte LaTeX em [`docs/relatorio/relatorio.tex`](docs/relatorio/relatorio.tex)). Os slides do pitch estão em [`docs/apresentacao/apresentacao.pdf`](docs/apresentacao/apresentacao.pdf), com o roteiro de fala em [`docs/apresentacao/roteiro.md`](docs/apresentacao/roteiro.md).
 
 ![Tela principal](docs/tela-principal.png)
 
@@ -30,7 +30,7 @@ scripts/seed.js                 # dados de exemplo
 test/api.test.js                # testes de integração
 Dockerfile                      # imagem usada no Cloud Run
 docker-compose.yml              # PostgreSQL para desenvolvimento
-docs/                           # capturas de tela e relatório (LaTeX)
+docs/                           # capturas de tela, relatório (LaTeX) e slides do pitch
 ```
 
 ## API REST
